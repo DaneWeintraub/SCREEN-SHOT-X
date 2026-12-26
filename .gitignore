@@ -1,0 +1,34 @@
+# Screenshots, local history and settings
+captures/
+history.json
+*.png
+!screenshot_x_icon.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.ini
+*.local
+.env*
+*.log
+
+# Local tooling and Python environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.release-test/
+.idea/
+.vscode/
+.agents/
+.codex/
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Only attach reviewed packages to Releases
+build/
+dist/
+*.spec
+*.exe
+*.zip

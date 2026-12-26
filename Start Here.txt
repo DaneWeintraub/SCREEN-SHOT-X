@@ -1,0 +1,27 @@
+ScreenShot X for Windows x64
+
+1. Right-click the downloaded ZIP and select Extract All. Choose a local
+   folder you can write to, outside any cloud sync folders.
+2. Open ScreenShot X.exe. You do not need Python or administrator rights.
+3. Click Region and drag around part of your screen. Try drawing an arrow,
+   then click Copy and paste the image into another app with Ctrl + V.
+
+Leave the main window open or minimized for hotkeys. Close it to quit.
+ScreenShot X does not add itself to Windows startup.
+
+Print Screen         Select a region (Esc cancels)
+Alt + Print Screen   Capture the active window
+Ctrl + Shift + 6     Capture the entire desktop
+Ctrl + Shift + H     Browse history
+Ctrl + Shift + P     Pin the last capture
+Ctrl + Z             Undo an edit
+
+If Windows or another app owns a hotkey, try the buttons instead.
+
+Captures and edits are automatically saved in the captures folder beside
+the EXE. History contains local paths. Keep the folder in place so those
+paths work. Older files can remain on disk after they leave History.
+Share the download link, never your working folder.
+
+To uninstall, close the app, copy out any pictures you want to keep,
+then delete the extracted folder.
